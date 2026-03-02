@@ -1,0 +1,22 @@
+<svg width="218" height="161" viewBox="0 0 218 161" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5" filter="url(#filter0_f_153_1161)">
+<path d="M320.446 8.70194C333.105 -14.3203 324.704 -43.2457 301.682 -55.9046C278.659 -68.5636 249.734 -60.1624 237.075 -37.1402L201.54 27.4857C188.881 50.508 197.282 79.4333 220.304 92.0923C243.327 104.751 272.252 96.3501 284.911 73.3278L320.446 8.70194Z" fill="#48CB6F"/>
+<path d="M234.963 -27.4586C244.505 -44.8138 238.172 -66.6191 220.817 -76.162C203.462 -85.7049 181.657 -79.3717 172.114 -62.0165L144.224 -11.2955C134.681 6.05976 141.015 27.865 158.37 37.4079C175.725 46.9508 197.53 40.6176 207.073 23.2624L234.963 -27.4586Z" fill="#98DE16"/>
+<path d="M157.526 -65.1766C164.732 -78.2816 159.95 -94.7468 146.845 -101.953C133.74 -109.158 117.275 -104.376 110.069 -91.2714L67.0476 -13.0306C59.8417 0.0744147 64.6239 16.5396 77.7289 23.7454C90.8339 30.9513 107.299 26.1691 114.505 13.0642L157.526 -65.1766Z" fill="#F6DC32"/>
+</g>
+<g filter="url(#filter1_f_153_1161)">
+<path d="M144 8.77866C227.472 -7.24105 213.419 19.7496 214.744 49.2515C214.98 51.3856 215.173 53.5839 215.338 55.8425C215.024 53.6426 214.842 51.4401 214.744 49.2515C211.493 19.8521 200.203 2.65336 144 8.77866Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_f_153_1161" x="0.977909" y="-168.023" width="388.077" height="328.724" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="31.3572" result="effect1_foregroundBlur_153_1161"/>
+</filter>
+<filter id="filter1_f_153_1161" x="128.803" y="-11.1974" width="101.734" height="82.237" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7.59868" result="effect1_foregroundBlur_153_1161"/>
+</filter>
+</defs>
+</svg>
